@@ -1,0 +1,123 @@
+#title {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    color: #003300;
+    margin-top: 0px;
+}
+
+#header1 {  
+    background-color: #339933;
+    margin-top: -10px;
+    margin-left: -10px;
+    height: 50px;
+    width: 1872px;
+    padding-left: 50px;
+    display: flex
+
+}
+#logo {
+    width: 50px;
+    height: 50px;
+}
+
+#navbar {
+    background-color: #669900;
+    margin-left: -10px;
+    padding-top: -5px;
+    width: 1922px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+.navbar_buttons {
+    border-radius: 0;
+    background-color: #669900;
+    border: 0;
+    cursor: pointer;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.navbar_buttons:hover {
+    background-color: #003300;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+#menu {
+    display: flex;
+}
+
+.menu_button {
+    height: 250px;
+    width: 250px;
+    cursor: pointer;
+    margin-left: 250px;
+    margin-top: 58px;
+    margin-bottom: 100px;
+    border: none;
+    border-radius: 40px;
+    display:flex;
+    justify-content: center;
+}
+
+.menu_button:hover {
+    border-color: #003300;
+}
+
+
+#footer {
+    background-color: #339933;
+    margin-left: -10px;
+    margin-top: 350px;
+    margin-bottom: -10px;
+    padding-left: -10px;
+    height: 120px;
+    width: 1920px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#footer p {
+    margin: 10px;
+}
+
+#about_us {
+    border-radius: 30px;
+    border-style: solid;
+    border-color: #003300;
+    background-color: #99cf2e;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 100px;
+    padding-left: 10px;
+}
+
+#subscription {
+    display: flex;
+    align-items: center;
+    margin-left: 390px;
+}
+
+.subscription_article {
+    border-radius: 30px;
+    border-style: solid;
+    border-color: #003300;
+    background-color: #99cf2e;
+    padding-left: 10px;
+    height: 600px;
+    width: 350px;
+    margin: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.subscription_button {
+    height: 50px;
+    width: 200px;
+    margin-left: 69px;
+    border-radius: 10px;
+    background-color: #003300;
+    color: #339933;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: -10px;
+    cursor: pointer;
+}
